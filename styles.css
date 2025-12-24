@@ -1,0 +1,670 @@
+body {
+  margin: 0;
+  box-sizing: border-box;
+  background-color: black;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+}
+
+@font-face {
+  font-family: "myfont";
+  src: url("fonts/Supreme-Variable.ttf");
+  font-weight: 100, 200, 300, 400, 500, 600, 700, 800;
+  font-style: normal;
+}
+
+.logo {
+  color: white;
+  font-family: "myfont";
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 100%;
+  margin: 0;
+}
+
+.coordinates {
+  color: white;
+  font-family: "myfont";
+  font-weight: 500px;
+  font-size: 14px;
+  letter-spacing: 4%;
+  margin: 0;
+}
+
+.date {
+  color: white;
+  opacity: 40%;
+  font-family: "myfont";
+  font-weight: 500px;
+  font-size: 14px;
+  letter-spacing: 4%;
+  margin: 0;
+}
+
+.header {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 160px;
+  margin-right: 160px;
+}
+
+.headright {
+  display: flex;
+  gap: 39.5px;
+  align-items: center;
+}
+
+.icontoggle {
+  width: 40px;
+  height: 24px;
+}
+
+.section1 {
+  margin-left: 142px;
+  display: flex;
+  flex-direction: column;
+}
+
+.slogan1 {
+  font-size: 96px;
+  font-family: myfont;
+  margin: none;
+  line-height: 100%;
+}
+
+.slogan2 {
+  font-size: 96px;
+  font-family: myfont;
+  margin: none;
+  color: yellow;
+}
+
+.slogan3 {
+  font-size: 96px;
+  font-family: myfont;
+}
+
+.hidden {
+  text-decoration: line-through 1.6px;
+  color: transparent;
+}
+
+h1 {
+  display: block;
+  font-size: 2em;
+  margin-block-start: 0.67em;
+  margin-block-end: 0.67em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  font-weight: bold;
+  unicode-bidi: isolate;
+  font-family: myfont;
+  font-size: 96px;
+  color: white;
+  margin: none;
+}
+
+.forfutures {
+  color: yellow;
+  text-decoration: line-through 1.6px;
+}
+
+.section2head {
+  font-family: myfont;
+  -webkit-text-stroke: 2px;
+  -webkit-text-stroke-color: #666666;
+  font-size: 88px;
+  font-weight: 800;
+  color: black;
+}
+
+.section1head {
+  font-family: myfont;
+  font-size: 96px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.section1text {
+  color: white;
+  font-size: 18px;
+  font-family: myfont;
+  font-weight: 300;
+  line-height: 160%;
+  width: 267px;
+  height: 58px;
+}
+
+.sectiontextandbutton {
+  display: flex;
+  margin-left: 142px;
+  gap: 63px;
+  align-items: center;
+  margin-bottom: 240px;
+}
+
+.letsworkbutton {
+  background-color: yellow;
+  border-radius: 100px;
+  width: 108px;
+  height: 108px;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 1.6%;
+  font-weight: 700;
+  border: 0px solid white;
+}
+
+.section2solution {
+  font-family: myfont;
+  color: yellow;
+  text-decoration: line-through 1.6px yellow;
+  -webkit-text-stroke: 0.1px yellow;
+}
+
+.section1forfutures {
+  font-family: myfont;
+  color: yellow;
+  text-decoration: line-through 1.6px yellow;
+  -webkit-text-stroke: 0.1px yellow;
+}
+
+.sectionbutton {
+  font-family: myfont;
+  width: 109px;
+  height: 48px;
+  border: 1px solid white;
+  border-radius: 100px;
+  background-color: transparent;
+  color: white;
+  font-size: 12px;
+  outline: 20px white;
+}
+
+.sectionbuttondiv {
+  font-family: myfont;
+  border: 1px white;
+}
+
+.section2 {
+  margin-left: 142px;
+  margin-top: 160px;
+}
+
+.section3,
+.section4,
+.section5 {
+  font-family: myfont;
+  margin-left: 142px;
+  margin-top: 160px;
+  margin-bottom: 160px;
+}
+
+.second3head {
+  font-family: myfont;
+  -webkit-text-stroke: 2px;
+  -webkit-text-stroke-color: #666666;
+  font-size: 88px;
+  font-weight: 800;
+}
+
+.projects {
+  color: yellow;
+  text-decoration: line-through 1.6px yellow;
+  -webkit-text-stroke: 0.1px yellow;
+}
+
+.zeros {
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+
+.navbar {
+  display: flex;
+  position: absolute;
+  
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+  padding: 25px;
+  background-color: rgb(0, 0, 0, 0.5);
+}
+
+.pagesinnavbar {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  margin: 0;
+}
+
+.menuicon {
+  color: black;
+  width: 32px;
+  height: 32px;
+}
+
+.zeroone {
+  font-family: myfont;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 4%;
+  margin: 0;
+}
+
+.graytext {
+  font-family: myfont;
+  color: #666666;
+  font-size: 12px;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+}
+
+.branddots {
+  color: transparent;
+  -webkit-text-stroke: 0px;
+}
+
+.imagepos {
+  background: url(/img/Frame\ 26.png) center no-repeat;
+  background-size: cover;
+  color: white(--white-to-black);
+}
+
+.card1macuiladora {
+  width: 550px;
+  height: 620px;
+  box-sizing: border-box;
+}
+
+.card1box {
+  width: auto;
+  height: 408px;
+  background-color: #626262;
+  background-image: url("img/Frame\ 27.png");
+  background-size: cover ;
+}
+
+.maquiladorahead {
+  font-size: 24px;
+  font-family: myfont;
+  font-weight: 500;
+  color: #E5E548;
+  letter-spacing: 4px;
+  line-height: 160%;
+  margin:0;
+}
+
+.maquiladoratext {
+  color: white;
+  font-size: 18px;
+  line-height: 160%;
+  font-weight: 300;
+  margin-top: 0;
+}
+
+.maquiladorasubhead {
+  font-size: 14px;
+  font-family: myfont;
+  font-weight: 400;
+  line-height: 160%;
+  color: white;
+  opacity: 40%;
+  margin:0;
+}
+
+.maquladoratext2 {
+  font-size: 14px;
+  font-family: myfont;
+  font-weight: 400;
+  color: white;
+  line-height: 160
+  margin:0;
+  
+}
+
+.dot_text {
+  display: flex;
+  margin: 0;
+  gap:12px;
+}
+
+.maquiladoramaintext {
+  display: flex;
+  flex-direction: column;
+  margin-left: 40px;
+  margin-top: 32px;
+  gap: 16px; 
+}
+
+.maquiladoracardnumber {
+  position: absolute;
+  color: transparent;
+  width: 172px;
+  height: 120px;
+  font-size: 168px;
+  font-family: myfont;
+  font-weight: 700;
+  line-height: 120px;
+  transform: rotate(270deg);
+  margin: 0;
+  padding: 0;
+  -webkit-text-stroke: 2px;
+  -webkit-text-stroke-color: white;
+  margin-left: 10px;
+  margin-top: 240px;
+}
+
+.triangle {
+  position: absolute;
+  background-color: transparent;
+
+  border-top: 100px solid black;
+  border-right: 100px solid transparent;
+}
+
+.triangle1 {
+  position: absolute;
+  left: 0;
+  top:0;
+  background-color: transparent;
+
+  border-top: 70px solid black;
+  border-right: 70px solid transparent;
+}
+
+.cards1_2,
+.cards3_4,
+.cards5_6 {
+  display: flex;
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+.cards {
+  display:flex;
+  flex-direction: column;
+  margin: auto;
+  gap:120px ;
+  padding-right: 150px;
+  box-sizing: border-box;
+}
+
+.section3button {
+  margin-top:90px;
+  margin-right:150px;
+  margin-bottom: 116px ;
+  display: flex;
+  justify-content: space-between;
+}
+
+.section4 {
+  font-family: myfont;
+  margin-left: 142px;
+  margin-top: 160px;
+  margin-bottom: 160px;
+}
+
+.website,
+.ui_ux,
+.social_media_guidline,
+.motion,
+.brand_strategy {
+  display: flex;
+  align-items:self-start;
+  gap: 24px;
+  height: 72px;
+  width: 770px;
+  border-bottom: 1px solid #FFFFFF33 ;
+}
+
+.servicenumber {
+  font-size: 14px;
+  font-weight: 400;
+  color: #FFFFFF;
+  opacity: 40%;
+  width: 24px;
+  height: 30px;
+  margin: 0;
+  margin-top: 4px;
+}
+
+.servicewebsite {
+  font-size: 32px;
+  margin: 0;
+  letter-spacing: 4px;
+  color: #FFFFFF;
+}
+
+.second4head {
+  font-family: myfont;
+  -webkit-text-stroke: 2px;
+  -webkit-text-stroke-color: #666666;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.services {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.section4_viewwork {
+  position:absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 290px;
+  height: 392px;
+  background-color: #626262 ;
+  top: 4085px;
+  left:1070px;
+}
+
+.view_button {
+  background-color: yellow;
+  border-radius: 100px;
+  width: 108px;
+  height: 108px;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 1.6%;
+  font-weight: 700;
+  border: 0px solid white;
+}
+
+.section5_journal {
+  display: flex;
+  gap:110px
+
+}
+
+.section5box {
+  width: 440px;
+  height: 408px;
+  background-color: #626262;
+  background-image: url("img/Frame\ 27.png");
+  background-size: cover ;
+}
+
+.section_journalmainbox {
+  gap:16px;
+  margin-top: 250px;
+  margin-right:120px;
+  
+}
+
+.section_journaltext {
+  display: flex;
+  flex-direction: column;
+  margin-right:120px;
+  gap:16px;
+}
+
+.section5_subhead {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 160%;
+  margin: 0;
+  color: white;
+}
+
+.section5_head {
+  font-size: 32px;
+  font-weight: 500px;
+  line-height: 120%;
+  letter-spacing: 4px;
+  margin:0;
+  color: #E5E548;
+}
+
+.section5_date {
+  color: #FFFFFF;
+  opacity: 40%;
+  font-size: 14px;
+  font-weight:400;
+  line-height: 160%;
+  margin:0;
+}
+
+.section5_button {
+  font-family: myfont;
+  width: 126px;
+  height: 48px;
+  font-weight: 700;
+  
+  border-radius: 100px;
+  background-color: white
+  color: white;
+  font-size: 12px;
+  outline: 20px white;
+}
+
+.fooaster_background {
+  position: absolute;
+  left: 0;
+  height: 778px;
+  width: 1440px;
+  background-color:#E5E548;
+  opacity:80%;
+}
+
+.footer {
+  width: auto;
+  min-height: 778px;
+  background-color: ;
+  font-family: myfont;
+  padding-left: 142px;
+  margin-top: 160px;
+  background-color:#E5E548
+}
+
+
+
+.footer_text {
+  font-family: myfont;
+  -webkit-text-stroke: 2px;
+  -webkit-text-stroke-color: #000000;
+  font-size: 88px;
+  font-weight: 700;
+  color: #E5E548;
+  margin:0;
+}
+
+.footer_business1 {
+  font-family: myfont;
+  color: rgb(0, 0, 0);
+  text-decoration: line-through 1.6px rgb(0, 0, 0);
+  -webkit-text-stroke: 0.1px rgb(0, 0, 0);
+}
+
+.footer_firstpart {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 112px;
+  padding-right: 190px;
+  padding-top:80px;
+  margin-bottom: 120px;
+}
+
+.footer_button {
+  background-color: rgb(255, 255, 255);
+  border-radius: 100px;
+  width: 108px;
+  height: 108px;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 1.6%;
+  font-weight: 700;
+  border: 0px solid #E5E548;
+}
+
+.logo2 {
+  color: #000000;
+  font-family: "myfont";
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 100%;
+  margin: 0;
+}
+
+.footer_info {
+  display:flex;
+  gap:128px
+}
+
+.footer_secondpart {
+  align-items: top;
+  display: flex;
+  gap:317px;
+}
+
+.category_name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 2px;
+}
+
+.footer_text1 {
+   font-size: 14px;
+   font-weight: 400;
+   line-height: 160%;
+   letter-spacing: 1px;
+   margin: 0;
+}
+
+.neuro_ideas_hq {
+ 
+}
+
+.category_text {
+  font-size: 14px;
+   font-weight: 500;
+   line-height: 200%;
+   letter-spacing: 4px;
+   margin: 0;
+}
+
+.categories {
+  align-items: top;
+}
+
+.socials {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
